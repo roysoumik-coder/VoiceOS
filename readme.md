@@ -138,6 +138,15 @@ GitHub: [roysoumik-coder](https://github.com/roysoumik-coder)
 **Project:** VoiceOS – AI-Powered Voice-Controlled PC Assistant  
 **Assistant Name:** Parth
 
+## 🖥️ Application Dashboard
+
+Here is a preview of the VoiceOS dashboard featuring
+the Parth AI assistant, live system monitoring,
+and voice-control interface.
+
+![VoiceOS Dashboard](screenshorts/dashboard.webp.webp)
+
+
 ---
 
 *Developed as a B.Tech Third-year project.*
